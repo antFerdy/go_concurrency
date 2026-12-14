@@ -14,6 +14,13 @@ func main() {
 	}()
 
 	go func() {
+		// defer func() {
+		// 	v := recover()
+		// 	if v != nil {
+		// 		log.Printf("Fuckkk %s", v)
+		// 	}
+		// }()
+
 		log.Println("Lauching new routine")
 		panic("aaaaahhh!")
 	}()
